@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northbound Studio — Brand and growth agency</title>
+<meta name="description" content="Northbound is a brand and digital marketing studio. Strategy, performance, content and web, built as one team.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__word"><span>Northbound</span></div>
+  <div class="loader__count"><span id="loaderCount">0</span>%</div>
+</div>
+
+<!-- Header -->
+<header class="nav" id="nav">
+  <a href="#hero" class="nav__logo" data-scroll>Northbound</a>
+  <a href="#contact" class="btn btn--small magnetic" data-scroll><span>Start a project</span></a>
+  <button class="nav__toggle" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+</header>
+
+<nav class="menu" id="menu" aria-label="Main">
+  <ul>
+    <li><a href="#about" data-scroll>About</a></li>
+    <li><a href="#services" data-scroll>Services</a></li>
+    <li><a href="#work" data-scroll>Work</a></li>
+    <li><a href="#why" data-scroll>Why us</a></li>
+    <li><a href="#process" data-scroll>Process</a></li>
+    <li><a href="#contact" data-scroll>Contact</a></li>
+  </ul>
+  <p class="menu__foot">hello@northbound.studio<br>Mumbai · London · Singapore</p>
+</nav>
+
+<main>
+
+<!-- 1. HERO -->
+<section class="hero" id="hero">
+  <div class="hero__bg"><img data-img="1522071820081-009f0129c71c" data-w="2000" alt="A marketing team working together around a table" fetchpriority="high"></div>
+  <div class="hero__shade"></div>
+  <div class="hero__inner">
+    <h1 class="hero__title" aria-label="We build brands people can't scroll past.">
+      <span class="line"><span>We build brands</span></span>
+      <span class="line"><span>people can’t</span></span>
+      <span class="line"><span class="outline">scroll past.</span></span>
+    </h1>
+    <div class="hero__foot">
+      <p class="hero__lede">Northbound is a brand and growth studio. Strategy, performance, content and web, made by one team that shares one scoreboard.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn btn--solid magnetic" data-scroll><span>Start a project</span></a>
+        <a href="#work" class="btn btn--ghost magnetic" data-scroll><span>See our work</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Brand strategy</span><i></i><span>Paid media</span><i></i><span>Social content</span><i></i><span>Websites</span><i></i><span>Product launches</span><i></i>
+      <span>Brand strategy</span><i></i><span>Paid media</span><i></i><span>Social content</span><i></i><span>Websites</span><i></i><span>Product launches</span><i></i>
+    </div>
+  </div>
+</section>
+
+<!-- 2. ABOUT -->
+<section class="about" id="about">
+  <div class="about__grid">
+    <div class="about__media">
+      <div class="about__img about__img--a"><img data-img="1553877522-43269d4ea984" data-w="1000" alt="Team reviewing a campaign plan" loading="lazy"></div>
+      <div class="about__img about__img--b" data-speed="-60"><img data-img="1542744173-8e7e53415bb0" data-w="800" alt="Presenting brand strategy to a client" loading="lazy"></div>
+      <div class="about__badge" data-speed="40">Since<br>2014</div>
+    </div>
+    <div class="about__text">
+      <p class="kicker">About Northbound</p>
+      <h2 class="reveal-words">We started as three people who were tired of agencies that hand over a deck and disappear. Today we are forty, and we still stay until the numbers move.</h2>
+      <div class="about__cols">
+        <div><h3>Vision</h3><p>Brands that earn attention by being useful, clear and a little bit brave.</p></div>
+        <div><h3>Values</h3><p>Say what we mean. Measure what matters. Share the credit and the blame.</p></div>
+        <div><h3>Expertise</h3><p>Positioning, paid and organic growth, content production, web and product design.</p></div>
+      </div>
+      <ul class="stats">
+        <li><b data-count="180">0</b><span>brands launched or relaunched</span></li>
+        <li><b data-count="42">0</b><span>industry awards</span></li>
+        <li><b data-count="96" data-suffix="%">0</b><span>clients who stay with us</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Full-screen transition -->
+<section class="curtain" id="curtain">
+  <div class="curtain__frame"><img data-img="1519389950473-47ba0277781c" data-w="2000" alt="Creative team collaborating on laptops" loading="lazy"></div>
+  <h2 class="curtain__text"><span>Strategy</span><span>meets</span><span>craft.</span></h2>
+</section>
+
+<!-- 3. SERVICES (horizontal pinned) -->
+<section class="services" id="services">
+  <div class="services__pin">
+    <div class="services__head">
+      <p class="kicker kicker--light">What we do</p>
+      <h2>Four disciplines.<br>One team.</h2>
+      <p class="services__hint">Keep scrolling</p>
+    </div>
+    <div class="services__track" id="servicesTrack">
+      <article class="panel">
+        <div class="panel__img"><img data-img="1557804506-669a67965ba0" data-w="1200" alt="Workshop planning brand positioning" loading="lazy"></div>
+        <div class="panel__body">
+          <h3>Brand strategy &amp; identity</h3>
+          <p>Positioning, naming, visual identity and the messaging system that holds it together.</p>
+          <ul><li>Research</li><li>Positioning</li><li>Identity</li><li>Guidelines</li></ul>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel__img"><img data-img="1460925895917-afdab827c52f" data-w="1200" alt="Analytics dashboard on a laptop" loading="lazy"></div>
+        <div class="panel__body">
+          <h3>Performance marketing</h3>
+          <p>Paid search, paid social and CRO, run against revenue and not vanity metrics.</p>
+          <ul><li>Paid search</li><li>Paid social</li><li>Analytics</li><li>CRO</li></ul>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel__img"><img data-img="1611162617213-7d7a39e9b1d7" data-w="1200" alt="Social media content on a phone" loading="lazy"></div>
+        <div class="panel__body">
+          <h3>Social &amp; content</h3>
+          <p>Short video, photography and community management that people actually follow.</p>
+          <ul><li>Video</li><li>Photography</li><li>Community</li><li>Influencers</li></ul>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel__img"><img data-img="1498050108023-c5249f4df085" data-w="1200" alt="Developer building a website" loading="lazy"></div>
+        <div class="panel__body">
+          <h3>Web &amp; product design</h3>
+          <p>Fast, accessible websites and launch pages built to convert from the first visit.</p>
+          <ul><li>UX design</li><li>Development</li><li>E-commerce</li><li>SEO</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. FEATURED PROJECTS -->
+<section class="work" id="work">
+  <header class="section-head">
+    <p class="kicker">Selected work</p>
+    <h2>Campaigns that<br>changed the numbers.</h2>
+  </header>
+  <div class="work__grid">
+    <button class="project p1" data-title="Oro Coffee" data-desc="Rebrand and launch campaign for a specialty roaster. Online sales up 3.4x in six months." data-gallery="1504384308090-c894fdcc538d,1497366216548-37526070297c,1486406146926-c627a92ad1ab">
+      <span class="project__img"><img data-img="1504384308090-c894fdcc538d" data-w="1400" alt="Oro Coffee campaign" loading="lazy"></span>
+      <span class="project__meta"><b>Oro Coffee</b><em>Rebrand · Launch</em></span>
+    </button>
+    <button class="project p2" data-title="Vela Fintech" data-desc="Paid acquisition engine that cut cost per signup by 58% across four markets." data-gallery="1432888498266-38ffec3eaf0a,1460925895917-afdab827c52f,1551434678-e076c223a692">
+      <span class="project__img"><img data-img="1432888498266-38ffec3eaf0a" data-w="1000" alt="Vela Fintech campaign" loading="lazy"></span>
+      <span class="project__meta"><b>Vela Fintech</b><em>Performance</em></span>
+    </button>
+    <button class="project p3" data-title="Fieldnote" data-desc="Product site and launch content for a note-taking app. 120k waitlist before release." data-gallery="1551434678-e076c223a692,1498050108023-c5249f4df085,1531482615713-2afd69097998">
+      <span class="project__img"><img data-img="1551434678-e076c223a692" data-w="1000" alt="Fieldnote product site" loading="lazy"></span>
+      <span class="project__meta"><b>Fieldnote</b><em>Web · Content</em></span>
+    </button>
+    <button class="project p4" data-title="Harbor &amp; Pine" data-desc="Seasonal social campaign for a home goods brand. 14M organic views in one month." data-gallery="1556761175-5973dc0f32e7,1611162617213-7d7a39e9b1d7,1557804506-669a67965ba0">
+      <span class="project__img"><img data-img="1556761175-5973dc0f32e7" data-w="1400" alt="Harbor and Pine campaign" loading="lazy"></span>
+      <span class="project__meta"><b>Harbor &amp; Pine</b><em>Social · Video</em></span>
+    </button>
+    <button class="project p5" data-title="Kestrel Mobility" data-desc="Brand identity and city-wide launch for an electric scooter service." data-gallery="1493612276216-ee3925520721,1600880292203-757bb62b4baf,1522071820081-009f0129c71c">
+      <span class="project__img"><img data-img="1493612276216-ee3925520721" data-w="1000" alt="Kestrel Mobility identity" loading="lazy"></span>
+      <span class="project__meta"><b>Kestrel Mobility</b><em>Identity</em></span>
+    </button>
+  </div>
+</section>
+
+<!-- 5. WHY CHOOSE US -->
+<section class="why" id="why">
+  <div class="why__sticky">
+    <p class="kicker kicker--light">Why Northbound</p>
+    <h2>The things clients tell us they can’t get elsewhere.</h2>
+    <div class="why__preview"><img id="whyImg" data-img="1531482615713-2afd69097998" data-w="900" alt="Our team in a working session" loading="lazy"></div>
+  </div>
+  <ol class="why__list">
+    <li data-img="1531482615713-2afd69097998"><h3>One team, one scoreboard</h3><p>Strategists, designers and media buyers share the same targets, so nobody optimises their own corner at your expense.</p></li>
+    <li data-img="1460925895917-afdab827c52f"><h3>Revenue-first reporting</h3><p>Every report starts with sales, leads and retention. Impressions come last, if at all.</p></li>
+    <li data-img="1600880292203-757bb62b4baf"><h3>Senior people on your account</h3><p>The partners who pitch you are the ones who work with you. No hand-off to a junior team.</p></li>
+    <li data-img="1553877522-43269d4ea984"><h3>Fixed scopes, no surprises</h3><p>You see the plan, the price and the timeline before we start, and we stick to all three.</p></li>
+  </ol>
+</section>
+
+<!-- 6. PROCESS -->
+<section class="process" id="process">
+  <div class="process__pin">
+    <header class="section-head section-head--row">
+      <p class="kicker">How we work</p>
+      <h2>From first call to measurable growth in five steps.</h2>
+    </header>
+    <div class="timeline">
+      <div class="timeline__line"><span id="timelineFill"></span></div>
+      <ol>
+        <li><span class="dot"></span><b>01</b><h3>Listen</h3><p>Stakeholder interviews, data audit and a frank look at where the brand stands today.</p></li>
+        <li><span class="dot"></span><b>02</b><h3>Define</h3><p>One positioning, one audience, one set of goals the whole team signs off on.</p></li>
+        <li><span class="dot"></span><b>03</b><h3>Design</h3><p>Identity, messaging and campaign concepts, tested early with real people.</p></li>
+        <li><span class="dot"></span><b>04</b><h3>Launch</h3><p>Content, media and web go live together on a coordinated calendar.</p></li>
+        <li><span class="dot"></span><b>05</b><h3>Grow</h3><p>Weekly tests, monthly reviews and a quarterly plan built on what the data says.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 7. TESTIMONIALS -->
+<section class="voices" id="voices">
+  <p class="kicker">Client voices</p>
+  <div class="voices__stage" id="voices-stage" aria-live="polite">
+    <figure class="quote is-active">
+      <blockquote>Northbound rebuilt our brand and our funnel at the same time. Online revenue tripled and our team finally knows what we stand for.</blockquote>
+      <figcaption><img data-img="1494790108377-be9c29b29330" data-w="160" alt="Portrait of Aanya Rao" loading="lazy"><span><b>Aanya Rao</b>Founder, Oro Coffee</span></figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>They treat our budget like their own. Cost per signup dropped by more than half and the reporting is the clearest we have ever had.</blockquote>
+      <figcaption><img data-img="1507003211169-0a1dd7228f2d" data-w="160" alt="Portrait of Daniel Okafor" loading="lazy"><span><b>Daniel Okafor</b>CMO, Vela Fintech</span></figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>The launch site was live in six weeks and it was beautiful and fast. Our waitlist hit six figures before we shipped a line of product code.</blockquote>
+      <figcaption><img data-img="1573496359142-b8d87734a5a2" data-w="160" alt="Portrait of Mei Tanaka" loading="lazy"><span><b>Mei Tanaka</b>Co-founder, Fieldnote</span></figcaption>
+    </figure>
+  </div>
+  <div class="voices__ctrl">
+    <button id="prevQ" aria-label="Previous testimonial">←</button>
+    <span id="qCount">1 / 3</span>
+    <button id="nextQ" aria-label="Next testimonial">→</button>
+  </div>
+</section>
+
+<!-- 8. CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact__intro">
+    <h2>Tell us what you’re building.</h2>
+    <p>We reply within one working day, usually sooner.</p>
+    <a class="contact__mail magnetic" href="mailto:hello@northbound.studio">hello@northbound.studio</a>
+    <ul class="social">
+      <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.behance.net" target="_blank" rel="noopener">Behance</a></li>
+      <li><a href="https://x.com" target="_blank" rel="noopener">X</a></li>
+    </ul>
+  </div>
+  <form class="form" id="contactForm" novalidate>
+    <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required><small class="err" aria-live="polite"></small></div>
+    <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required><small class="err" aria-live="polite"></small></div>
+    <div class="field"><label for="interest">What do you need?</label>
+      <select id="interest" name="interest" required>
+        <option value="">Choose one</option>
+        <option>Brand strategy &amp; identity</option>
+        <option>Performance marketing</option>
+        <option>Social &amp; content</option>
+        <option>Web &amp; product design</option>
+        <option>Not sure yet</option>
+      </select><small class="err" aria-live="polite"></small></div>
+    <div class="field"><label for="message">Tell us about the project</label><textarea id="message" name="message" rows="4" required minlength="20"></textarea><small class="err" aria-live="polite"></small></div>
+    <button type="submit" class="btn btn--solid magnetic"><span>Send message</span></button>
+    <p class="form__ok" id="formOk" role="status" hidden>Thanks, your message is in. We will reply within one working day.</p>
+  </form>
+</section>
+
+</main>
+
+<!-- 9. FOOTER -->
+<footer class="footer">
+  <div class="footer__top">
+    <nav aria-label="Footer">
+      <h4>Explore</h4>
+      <a href="#about" data-scroll>About</a><a href="#services" data-scroll>Services</a><a href="#work" data-scroll>Work</a><a href="#process" data-scroll>Process</a>
+    </nav>
+    <div><h4>Studios</h4><p>Mumbai<br>London<br>Singapore</p></div>
+    <div><h4>Say hello</h4><p>hello@northbound.studio<br>+91 22 5555 0142</p></div>
+    <button class="footer__top-btn magnetic" id="toTop">Back to top ↑</button>
+  </div>
+  <p class="footer__word" aria-hidden="true">Northbound</p>
+  <p class="footer__legal">© <span id="year"></span> Northbound Studio Pvt. Ltd. All rights reserved.</p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project gallery" hidden>
+  <button class="lightbox__close" id="lbClose" aria-label="Close gallery">Close</button>
+  <div class="lightbox__stage"><img id="lbImg" alt=""></div>
+  <div class="lightbox__info"><h3 id="lbTitle"></h3><p id="lbDesc"></p></div>
+  <div class="lightbox__nav"><button id="lbPrev" aria-label="Previous image">←</button><span id="lbCount"></span><button id="lbNext" aria-label="Next image">→</button></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
